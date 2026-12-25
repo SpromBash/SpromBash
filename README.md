@@ -57,6 +57,7 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
 |---|---|
 | [sprombash.github.io](https://sprombash.github.io) | Mi portfolio: seguridad ofensiva, herramientas propias y desarrollo web. |
 | [Web de writeups](https://sprombash.github.io/htb-writeups/) | Writeups de Hack The Box paso a paso, con buscador. Solo máquinas retiradas o de Starting Point. |
+| [phish-triage](https://github.com/SpromBash/phish-triage) | Analiza correos sospechosos (`.eml`) para un SOC: puntúa cabeceras, enlaces y adjuntos, y explica cada punto. |
 | [htb-scaffolder](https://github.com/SpromBash/htb-scaffolder) | Prepara una máquina de HTB en un comando: carpeta, nmap en dos fases y README listo para rellenar. |
 | [web-enum](https://github.com/SpromBash/web-enum) | Enumeración web de objetivos autorizados: tecnologías, contenido con wordlists y cabeceras de seguridad. |
 | [osint-recon](https://github.com/SpromBash/osint-recon) | Reúne en paralelo información pública de un dominio u organización desde varias fuentes OSINT. |
