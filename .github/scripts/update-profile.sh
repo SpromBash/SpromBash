@@ -16,7 +16,7 @@ set -euo pipefail
 export LC_ALL=C.UTF-8   # ${#texto} cuenta caracteres, no bytes
 
 REPO="${WRITEUPS_REPO:-SpromBash/htb-writeups}"
-SITE="${WRITEUPS_SITE:-https://sprombash.github.io/htb-writeups}"
+SITE="${WRITEUPS_SITE:-https://tecendiaz.com/htb-writeups}"
 LIMIT="${LIMIT:-6}"
 README="${1:-README.md}"
 ROADMAP_DATA="${ROADMAP_DATA:-data/roadmap.yml}"
