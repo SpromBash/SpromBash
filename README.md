@@ -25,11 +25,11 @@ Estudio   : eJPT · Introducción al Hacking (Hack4u) · Hack The Box
   <tr>
     <td width="33%" valign="top">
       <a href="https://tecendiaz.com"><img src="assets/portfolio-borde.webp" alt="Portada de mi portfolio" width="100%"></a>
-      <h3><a href="https://github.com/SpromBash/SpromBash.github.io">Portfolio</a></h3>
+      <h3><a href="https://tecendiaz.com">Portfolio</a></h3>
       Mi web personal: seguridad ofensiva, herramientas propias y desarrollo web. Lee los writeups de htb-writeups y se publica sola.<br><br>
       <img src="https://img.shields.io/badge/Astro-1B2A49?style=flat-square&logo=astro&logoColor=white" alt="Astro">
       <img src="https://img.shields.io/badge/TypeScript-1B2A49?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/GitHub_Pages-1B2A49?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
+      <img src="https://img.shields.io/badge/Cloudflare-1B2A49?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
     </td>
     <td width="33%" valign="top">
       <a href="https://tenerifefitclub.com"><img src="assets/tenerife-fitclub-borde.webp" alt="Portada de la web de Tenerife FitClub" width="100%"></a>
